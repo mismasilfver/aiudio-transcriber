@@ -1,0 +1,18 @@
+# AIudio Transcriber Dependencies
+# Before adding new dependencies, verify with user per AGENTS.md
+
+# Core transcription
+faster-whisper>=1.0.0  # https://github.com/SYSTRAN/faster-whisper
+
+# Web UI
+streamlit>=1.30.0  # https://docs.streamlit.io/
+
+# HTTP requests for URL downloading and Ollama API
+requests>=2.31.0  # https://requests.readthedocs.io/
+
+# Ollama Python client
+ollama>=0.1.0  # https://github.com/ollama/ollama-python
+
+# Testing
+pytest>=7.0.0
+pytest-mock>=3.10.0

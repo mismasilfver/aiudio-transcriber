@@ -1,0 +1,22 @@
+# Development dependencies for AIudio Transcriber
+# Install with: pip install -r requirements-dev.txt
+
+# Code formatting
+black>=24.0.0  # https://black.readthedocs.io/
+isort>=5.13.0  # https://pycqa.github.io/isort/
+
+# Linting
+flake8>=7.0.0  # https://flake8.pycqa.org/
+pylint>=3.0.0  # https://pylint.readthedocs.io/
+ruff>=0.3.0    # https://docs.astral.sh/ruff/
+
+# Type checking
+mypy>=1.8.0    # https://mypy.readthedocs.io/
+
+# Testing
+pytest>=7.0.0
+pytest-mock>=3.10.0
+pytest-cov>=4.1.0  # Coverage reporting
+
+# Pre-commit hooks (optional)
+pre-commit>=3.5.0  # https://pre-commit.com/
